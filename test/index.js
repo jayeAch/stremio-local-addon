@@ -1,2 +1,0 @@
-require('./storage')
-require('./addon')
