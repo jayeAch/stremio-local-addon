@@ -1,0 +1,5 @@
+nohup: ignoring input
+HTTP addon accessible at: http://127.0.0.1:1222/manifest.json
+Scanning: /storage/emulated/0, /storage/882E-17EE
+REQ GET /manifest.json
+BAD REQUEST (https?) HPE_INVALID_METHOD
